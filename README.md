@@ -1,6 +1,6 @@
-# HerMusic – Diya Edition
+# HerMusic 
 
-A personalised Android music player by Ajash, made for Diya.
+A personalised Android music player by Ajash
 
 ## Features
 - Kotlin and Jetpack Compose
@@ -18,4 +18,4 @@ Get the latest APK from the [GitHub Releases](https://github.com/AJASH22/HerMusi
 Run `./gradlew assembleDebug` or open the project in Android Studio.
 
 ## Credits
-Made by Ajash, for Diya.
+Made by Ajash
